@@ -16,8 +16,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Evolutie Hub | Modern ERP",
-  description: "Sistema de Gestão Evolutie Hub",
+  title: "Evolutie Hub - Gestão Inteligente",
+  description: "Plataforma de Gestão Inteligente Evolutie Hub",
 };
 
 export default function RootLayout({
